@@ -1,4 +1,4 @@
-# Move-thriller-
+# movie-trailer
 
 This project displays movie trailers with a modern responsive design.  
 Built using:
